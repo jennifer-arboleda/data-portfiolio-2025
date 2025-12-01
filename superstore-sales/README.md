@@ -216,10 +216,8 @@ superstore-sales/
 ## 📧 Contact
 
 **Jennifer**  
-[Your Email]  
-[Your LinkedIn]  
-[Your Portfolio Website]
-
+arboleda.jen@gmail.com 
+linkedin.com/in/jennifer-arboleda
 ---
 
 ## 📝 License
