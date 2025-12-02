@@ -2,7 +2,7 @@
 
 A comprehensive end-to-end data analytics project demonstrating proficiency in **Excel**, **SQL**, and **Tableau** for business intelligence and data visualization.
 
-![Dashboard Preview](tableau/dashboard_screenshot.png)
+![Dashboard Preview](/dashboard_screenshot.png)
 *Interactive sales performance dashboard built in Tableau*
 
 ---
